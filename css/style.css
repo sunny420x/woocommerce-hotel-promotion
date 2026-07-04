@@ -1,0 +1,40 @@
+.hotel-promotion-price {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.hotel-promotion-price .hotel-promotion-old-price {
+    text-decoration: line-through;
+    opacity: 0.75;
+}
+
+.hotel-promotion-price .hotel-promotion-new-price {
+    text-decoration: none;
+    color: #d93025;
+    font-weight: 700;
+}
+
+.swiper-slide .room-price .hotel-promotion-price,
+.swiper-slide .room-price,
+.swiper-slide .woocommerce-Price-amount {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.swiper-slide .room-price del,
+.swiper-slide .room-price .hotel-promotion-old-price,
+.swiper-slide .room-price .woocommerce-Price-amount del {
+    text-decoration: line-through;
+    opacity: 0.75;
+}
+
+.swiper-slide .room-price ins,
+.swiper-slide .room-price .hotel-promotion-new-price {
+    text-decoration: none;
+    color: #d93025;
+    font-weight: 700;
+}
